@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.openpwa/openpwa",
+  "description": "A tool discovery hub for AI assistants: search, compare and get picks from 200,000+ web apps.",
+  "title": "OpenPWA",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.openpwa.kr/agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.openpwa.kr/mcp",
+      "headers": [
+        {
+          "description": "Optional. 'Bearer <free OpenPWA agent key>' for higher limits and submissions. Reading works without it.",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
